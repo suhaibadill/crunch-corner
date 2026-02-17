@@ -175,3 +175,59 @@ a {
   line-height: 1.6;
 }
 /* About End*/
+
+/* Offers Start*/
+#offers {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  background: url(./img/offer-background.jpg) center center/cover fixed;
+}
+
+#offers .offers-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+#offers .offers-header h2 {
+  font-size: 40px;
+  color: var(--orange);
+  margin-bottom: 20px;
+}
+
+#offers .offers-header p {
+  color: var(--white);
+  font-weight: 500;
+}
+
+#offers .offers-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+}
+
+#offers .offers-content .offer img {
+  width: 200px;
+}
+
+#offers .offers-content .offer h3 {
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+#offers .offers-content .offer p {
+  font-size: 14px;
+  padding: 0 20px;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+
+#offers .offers-content .offer span {
+  font-size: 18px;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+/* Offers End*/
